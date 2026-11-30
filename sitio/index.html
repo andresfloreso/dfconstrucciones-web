@@ -1,34 +1,85 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DF Construcciones SPA — Instalación de cerámicas y porcelanatos</title>
-  <meta name="description" content="Especialistas en instalación de cerámicas y porcelanatos en pisos y muros: baños, cocinas, pisos interiores y exteriores.">
+  <meta name="description" content="Especialistas en instalación de cerámicas y porcelanatos en pisos y muros: baños, cocinas, pisos interiores y exteriores en la Región Metropolitana.">
+  <link rel="canonical" href="{{SITE_URL}}/">
+  <meta name="theme-color" content="#25282c">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="DF Construcciones SPA">
+  <meta property="og:title" content="DF Construcciones SPA — Instalación de cerámicas y porcelanatos">
+  <meta property="og:description" content="Especialistas en instalación de cerámicas y porcelanatos en pisos y muros: baños, cocinas, pisos interiores y exteriores en la Región Metropolitana.">
+  <meta property="og:url" content="{{SITE_URL}}/">
+  <meta property="og:image" content="{{SITE_URL}}/img/og-imagen.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "{{SITE_URL}}/#empresa",
+    "name": "DF Construcciones SPA",
+    "description": "Instalación de cerámicas y porcelanatos en pisos y muros: baños, cocinas, pisos interiores y exteriores.",
+    "url": "{{SITE_URL}}/",
+    "logo": "{{SITE_URL}}/img/logo.png",
+    "image": "{{SITE_URL}}/img/og-imagen.jpg",
+    "telephone": "+56945790412",
+    "email": "ceramicas.domingo.flores@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Providencia 1208, oficina 1603",
+      "addressLocality": "Providencia",
+      "addressRegion": "Región Metropolitana",
+      "addressCountry": "CL"
+    },
+    "areaServed": { "@type": "AdministrativeArea", "name": "Región Metropolitana de Santiago" },
+    "sameAs": ["https://wa.me/56945790412"],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de cerámicas y porcelanatos en baños" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de cerámicas y porcelanatos en cocinas" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de pisos interiores" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de pisos exteriores" } }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="encabezado">
     <div class="contenedor encabezado__barra">
       <a class="marca" href="index.html" aria-label="DF Construcciones SPA, ir al inicio">
-        <img src="img/logo.jpg" alt="DF Construcciones SPA — Cerámicas y construcción" width="440" height="333">
+        <picture>
+          <source srcset="img/logo.webp" type="image/webp">
+          <img src="img/logo.png" alt="DF Construcciones SPA — Cerámicas y construcción" width="240" height="240">
+        </picture>
       </a>
-      <button class="menu-boton" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
       <nav class="nav" id="menu" aria-label="Principal">
         <a href="index.html" aria-current="page">Inicio</a>
         <a href="nosotros.html">Sobre nosotros</a>
         <a href="servicios.html">Servicios</a>
-        <a href="galeria.html">Galería</a>
+        <a href="proyectos.html">Proyectos</a>
         <a href="contacto.html">Contacto</a>
         <a class="nav__cta" href="tel:+56945790412">Llámanos</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
     <section class="heroe">
       <div class="contenedor heroe__grilla">
         <div>
@@ -39,22 +90,22 @@
           <p class="firma heroe__firma">Tus espacios, nuestra especialidad</p>
           <div class="acciones">
             <a class="boton" href="contacto.html">Pedir cotización</a>
-            <a class="boton boton--contorno" href="tel:+56945790412">+56 9 4579 0412</a>
+            <a class="boton boton--contorno" href="tel:+56945790412">+56&nbsp;9&nbsp;4579&nbsp;0412</a>
           </div>
         </div>
         <div class="mosaico" role="img" aria-label="Baño, cocina, piso interior y terraza con cerámicas instaladas">
-          <img src="img/banos.jpg" alt="">
-          <img src="img/cocinas.jpg" alt="">
-          <img src="img/pisos-interiores.jpg" alt="">
-          <img src="img/pisos-exteriores.jpg" alt="">
+          <img src="img/fotos/banos.jpg" alt="" width="315" height="204" data-sizes="(max-width: 960px) 50vw, 240px" fetchpriority="high">
+          <img src="img/fotos/cocinas.jpg" alt="" width="308" height="204" data-sizes="(max-width: 960px) 50vw, 240px" fetchpriority="high">
+          <img src="img/fotos/pisos-interiores.jpg" alt="" width="314" height="204" data-sizes="(max-width: 960px) 50vw, 240px" fetchpriority="high">
+          <img src="img/fotos/pisos-exteriores.jpg" alt="" width="394" height="174" data-sizes="(max-width: 960px) 50vw, 240px" fetchpriority="high">
         </div>
       </div>
     </section>
 
-    <section class="seccion">
+    <section class="seccion" aria-labelledby="donde">
       <div class="contenedor">
         <div class="seccion__cabecera">
-          <h2>Dónde instalamos</h2>
+          <h2 id="donde">Dónde instalamos</h2>
           <p>Trabajamos pisos y muros en los espacios de tu casa o negocio, con cerámica y porcelanato.</p>
         </div>
         <div class="servicios">
@@ -83,13 +134,13 @@
       </div>
     </section>
 
-    <section class="seccion seccion--oscura">
+    <section class="seccion seccion--oscura" aria-labelledby="porque">
       <div class="contenedor dos-columnas">
         <div>
-          <h2>Por qué trabajar con nosotros</h2>
-          <p style="color:#c9ccd1">Un buen revestimiento se nota en los detalles: el corte, la junta, el nivel. Cuidamos cada uno.</p>
+          <h2 id="porque">Por qué trabajar con nosotros</h2>
+          <p class="texto-claro">Un buen revestimiento se nota en los detalles: el corte, la junta, el nivel. Cuidamos cada uno.</p>
         </div>
-        <ul class="razones" style="grid-template-columns:1fr">
+        <ul class="razones razones--una-columna">
           <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#f26a1b"/><path d="M8.5 15.5 13 20l8.5-9.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Trabajo profesional y confiable</strong><span>Instalación prolija, de principio a fin.</span></div></li>
           <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#f26a1b"/><path d="M8.5 15.5 13 20l8.5-9.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Acabados de primera calidad</strong><span>Terminaciones parejas en cada superficie.</span></div></li>
           <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#f26a1b"/><path d="M8.5 15.5 13 20l8.5-9.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Cumplimiento de plazos</strong><span>Trabajamos con fechas claras y las respetamos.</span></div></li>
@@ -98,27 +149,27 @@
       </div>
     </section>
 
-    <section class="seccion">
+    <section class="seccion" aria-labelledby="proyectos">
       <div class="contenedor">
         <div class="seccion__cabecera">
-          <h2>Proyectos y materiales</h2>
-          <p>Una muestra de lo que instalamos.</p>
+          <h2 id="proyectos">Proyectos y materiales</h2>
+          <p>Una muestra de los espacios y materiales con los que trabajamos.</p>
         </div>
         <div class="galeria">
-          <figure><img src="img/banos.jpg" alt="Baño con muros y piso revestidos en porcelanato gris" loading="lazy"><figcaption>Baños</figcaption></figure>
-          <figure><img src="img/cocinas.jpg" alt="Cocina con isla y piso de porcelanato" loading="lazy"><figcaption>Cocinas</figcaption></figure>
-          <figure><img src="img/pisos-interiores.jpg" alt="Living con piso de porcelanato pulido" loading="lazy"><figcaption>Pisos interiores</figcaption></figure>
+          <figure><img src="img/fotos/banos.jpg" alt="Baño con muros y piso revestidos en porcelanato gris" width="315" height="204" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"><figcaption>Baños</figcaption></figure>
+          <figure><img src="img/fotos/cocinas.jpg" alt="Cocina con isla y piso de porcelanato" width="308" height="204" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"><figcaption>Cocinas</figcaption></figure>
+          <figure><img src="img/fotos/pisos-interiores.jpg" alt="Living con piso de porcelanato pulido" width="314" height="204" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"><figcaption>Pisos interiores</figcaption></figure>
         </div>
-        <div class="acciones"><a class="boton boton--oscuro" href="galeria.html">Ver galería completa</a></div>
+        <div class="acciones"><a class="boton boton--oscuro" href="proyectos.html">Ver todos los proyectos</a></div>
       </div>
     </section>
   </main>
 
-  <section class="llamado">
+  <section class="llamado" aria-labelledby="llamado-titulo">
     <div class="contenedor llamado__interior">
       <div>
-        <h2>Cuéntanos tu proyecto y te asesoramos.</h2>
-        <span class="firma">¡Haz realidad tus proyectos!</span>
+        <h2 id="llamado-titulo">Cuéntanos tu proyecto y te asesoramos.</h2>
+        <p class="firma">¡Haz realidad tus proyectos!</p>
       </div>
       <a class="boton" href="contacto.html">Pedir cotización</a>
     </div>
@@ -128,29 +179,32 @@
     <div class="contenedor pie__grilla">
       <div>
         <p class="pie__nombre">DF <span>Construcciones</span> SPA</p>
-        <p>Cerámicas y construcción. Instalación de cerámicas y porcelanatos en pisos y muros.</p>
+        <p>Cerámicas y construcción. Instalación de cerámicas y porcelanatos en pisos y muros en la Región Metropolitana.</p>
       </div>
-      <div>
-        <h3>Páginas</h3>
+      <nav aria-label="Páginas del sitio">
+        <h2 class="pie__titulo">Páginas</h2>
         <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="nosotros.html">Sobre nosotros</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="galeria.html">Galería</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Sobre nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
         </ul>
-      </div>
+      </nav>
       <div>
-        <h3>Contacto</h3>
+        <h2 class="pie__titulo">Contacto</h2>
         <ul>
-          <li><a href="tel:+56945790412">+56 9 4579 0412</a></li>
+          <li><a href="tel:+56945790412">+56&nbsp;9&nbsp;4579&nbsp;0412</a></li>
           <li><a href="mailto:ceramicas.domingo.flores@gmail.com">ceramicas.domingo.flores@gmail.com</a></li>
           <li><a href="https://wa.me/56945790412" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Providencia+1208%2C+Providencia%2C+Santiago" target="_blank" rel="noopener">Providencia 1208, oficina 1603, Providencia, Región Metropolitana</a></li>
         </ul>
       </div>
     </div>
-    <div class="contenedor pie__legal">© 2026 DF Construcciones SPA. Todos los derechos reservados.</div>
+    <div class="contenedor pie__legal">© <span data-anio>2026</span> DF Construcciones SPA. Todos los derechos reservados.</div>
   </footer>
-  <script src="js/main.js"></script>
+
+  <a class="whatsapp-flotante" href="https://wa.me/56945790412" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg></a>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
