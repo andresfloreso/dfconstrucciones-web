@@ -1,0 +1,20 @@
+{
+  "name": "dfconstrucciones-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web corporativo de DF Construcciones SPA",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "validar": "html-validate \"sitio/*.html\"",
+    "dev": "npm run build && npm run preview"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "html-validate": "^9.0.0",
+    "sharp": "^0.34.0"
+  }
+}
