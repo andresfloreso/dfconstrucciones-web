@@ -1,0 +1,17 @@
+flowchart LR
+  A(["Cliente entra al sitio<br/>(Google, WhatsApp, recomendación)"]) --> B{"¿Cómo quiere<br/>contactar?"}
+  B -->|"Llamar"| T["Botón Llámanos / teléfono<br/>→ marcador del celular"]
+  B -->|"WhatsApp directo"| W["Botón flotante WhatsApp<br/>→ chat con la empresa"]
+  B -->|"Cotizar con detalle"| F["Pedir cotización<br/>→ página Contacto"]
+  F --> G["Completa formulario<br/>nombre*, teléfono, comuna,<br/>servicio, detalle*"]
+  G --> V{"¿Campos<br/>obligatorios OK?"}
+  V -->|"No"| E["Mensaje de error<br/>y foco en el campo"] --> G
+  V -->|"Sí"| K{"Canal elegido"}
+  K -->|"Enviar por WhatsApp"| W2["WhatsApp con el<br/>mensaje armado"]
+  K -->|"Enviar por correo"| M["App de correo con<br/>asunto y cuerpo armados"]
+  T --> R(["Empresa responde y agenda visita"])
+  W --> R
+  W2 --> R
+  M --> R
+  classDef ok fill:#25282c,color:#fff,stroke:#f26a1b,stroke-width:2px
+  class R,A ok

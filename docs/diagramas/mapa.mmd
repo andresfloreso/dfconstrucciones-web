@@ -1,0 +1,17 @@
+flowchart TD
+  H["Inicio<br/><small>index.html</small>"]:::home
+  H --> N["Sobre nosotros<br/><small>Presentación · Misión · Visión · Cómo trabajamos</small>"]
+  H --> S["Servicios<br/><small>Baños · Cocinas · Pisos interiores · Pisos exteriores · Terminaciones · Proceso</small>"]
+  H --> P["Proyectos<br/><small>Galería con filtros · Visor de fotos</small>"]
+  H --> C["Contacto<br/><small>Ficha de contacto · Formulario de cotización</small>"]:::cta
+  subgraph G["Elementos globales (todas las páginas)"]
+    direction LR
+    E1["Encabezado y menú<br/>+ botón Llámanos"]
+    E2["Banda: Pedir cotización"]
+    E3["Pie: páginas, teléfono,<br/>correo, WhatsApp, oficina"]
+    E4["Botón flotante WhatsApp"]
+  end
+  X["Página 404"]:::sec
+  classDef home fill:#25282c,color:#ffffff,stroke:#f26a1b,stroke-width:3px
+  classDef cta fill:#b84a0a,color:#ffffff,stroke:#b84a0a
+  classDef sec fill:#f6f5f2,stroke-dasharray:4 3

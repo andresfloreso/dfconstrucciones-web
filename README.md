@@ -83,6 +83,12 @@ También se puede abrir `sitio/index.html` directamente en el navegador para rev
 
 | Documento | Para qué |
 |---|---|
+| [`docs/01-requerimientos.md`](docs/01-requerimientos.md) | Requerimientos funcionales y no funcionales priorizados (semana 1) |
+| [`docs/02-arquitectura-informacion.md`](docs/02-arquitectura-informacion.md) | Mapa del sitio y flujos de contacto (semana 2) |
+| [`docs/wireframes/`](docs/wireframes/README.md) | Wireframes de baja fidelidad en escritorio y celular (semana 2) |
+| [`docs/04-guia-estilo.md`](docs/04-guia-estilo.md) | Identidad visual: paleta, tipografías, motivo de juntas y componentes (semana 3) |
+| [`docs/capturas/`](docs/capturas/) | Prototipo de alta fidelidad: capturas del sitio en escritorio y celular |
+| [`docs/plantilla-acta-reunion.md`](docs/plantilla-acta-reunion.md) | Plantilla para las actas de reunión con el supervisor |
 | [`docs/manual-galeria.md`](docs/manual-galeria.md) | Manual breve para agregar fotos de proyectos (supervisor) |
 | [`docs/checklist-qa.md`](docs/checklist-qa.md) | Lista de verificación de calidad antes de cada entrega |
 | [`docs/pruebas-usabilidad.md`](docs/pruebas-usabilidad.md) | Pauta y registro de pruebas de usabilidad con usuarios |
