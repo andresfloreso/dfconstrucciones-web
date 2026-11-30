@@ -54,7 +54,7 @@
     <section class="cabecera-pagina">
       <div class="contenedor">
         <h1>Proyectos</h1>
-        <p>Espacios y materiales con los que trabajamos.</p>
+        <p>Obras terminadas y en curso, y los materiales con los que trabajamos.</p>
       </div>
     </section>
 
@@ -67,12 +67,33 @@
           <button type="button" class="filtro" data-filtro="cocinas" aria-pressed="false">Cocinas</button>
           <button type="button" class="filtro" data-filtro="pisos-interiores" aria-pressed="false">Pisos interiores</button>
           <button type="button" class="filtro" data-filtro="pisos-exteriores" aria-pressed="false">Pisos exteriores</button>
+          <button type="button" class="filtro" data-filtro="en-obra" aria-pressed="false">Obras en curso</button>
           <button type="button" class="filtro" data-filtro="materiales" aria-pressed="false">Materiales</button>
         </div>
         <p class="filtros__estado" aria-live="polite" data-estado></p>
 
         <div class="galeria galeria--proyectos" data-galeria>
           <!-- PROYECTOS: para agregar una foto, copia un bloque <figure> completo (ver docs/manual-galeria.md) -->
+          <figure class="galeria__item galeria__item--vertical" data-categoria="banos">
+            <a class="galeria__enlace" href="img/fotos/bano-porcelanato-vista-general.jpg"><img src="img/fotos/bano-porcelanato-vista-general.jpg" alt="Baño terminado con muros y piso en porcelanato beige, vanitorio de madera e inodoro" width="960" height="1280" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
+            <figcaption>Baño terminado<span>Porcelanato en muros y piso</span></figcaption>
+          </figure>
+          <figure class="galeria__item galeria__item--vertical" data-categoria="banos">
+            <a class="galeria__enlace" href="img/fotos/bano-porcelanato-ducha.jpg"><img src="img/fotos/bano-porcelanato-ducha.jpg" alt="Ducha con muros revestidos en porcelanato beige y mampara de vidrio" width="960" height="1280" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
+            <figcaption>Zona de ducha<span>Porcelanato en formato rectangular</span></figcaption>
+          </figure>
+          <figure class="galeria__item galeria__item--vertical" data-categoria="en-obra">
+            <a class="galeria__enlace" href="img/fotos/piscina-revestimiento-obra.jpg"><img src="img/fotos/piscina-revestimiento-obra.jpg" alt="Piscina en obra con muro revestido en cerámica verde y borde de piedra" width="899" height="1599" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
+            <figcaption>Piscina en obra<span>Cerámica en muro y borde perimetral</span></figcaption>
+          </figure>
+          <figure class="galeria__item galeria__item--vertical" data-categoria="banos">
+            <a class="galeria__enlace" href="img/fotos/bano-porcelanato-lavamanos.jpg"><img src="img/fotos/bano-porcelanato-lavamanos.jpg" alt="Muro de baño con porcelanato beige tras espejo iluminado y vanitorio de madera" width="960" height="1280" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
+            <figcaption>Muro de lavamanos<span>Cortes y juntas alineadas</span></figcaption>
+          </figure>
+          <figure class="galeria__item" data-categoria="en-obra">
+            <a class="galeria__enlace" href="img/fotos/muro-porcelanato-instalacion.jpg"><img src="img/fotos/muro-porcelanato-instalacion.jpg" alt="Muro en instalación con porcelanato de gran formato y niveladores de juntas" width="1599" height="899" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
+            <figcaption>Muro en instalación<span>Gran formato con niveladores</span></figcaption>
+          </figure>
           <figure class="galeria__item" data-categoria="banos">
             <a class="galeria__enlace" href="img/fotos/banos.jpg"><img src="img/fotos/banos.jpg" alt="Baño con muros y piso revestidos en porcelanato gris" width="315" height="204" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
             <figcaption>Baños<span>Muros y piso en porcelanato</span></figcaption>

@@ -4,7 +4,7 @@ Este manual permite agregar fotos nuevas a la página **Proyectos** sin conocimi
 
 ## Antes de empezar: la foto
 
-- Usa fotos **horizontales**, bien iluminadas y tomadas de día. Se muestran recortadas en proporción 4:3.
+- Usa fotos bien iluminadas, tomadas de día y con el espacio ordenado (sin herramientas ni personas reflejadas en espejos o vidrios). Las horizontales se muestran en proporción 4:3 y las verticales ocupan dos filas.
 - Tamaño ideal: entre 1600 y 3000 px de ancho. Sirve la foto tal como sale del celular: el sitio la achica y la convierte a WebP automáticamente.
 - Nombre del archivo: en minúsculas, sin tildes ni espacios, con guiones. Ejemplos:
   `bano-las-condes-2026.jpg`, `terraza-nunoa.jpg`, `cocina-providencia.jpg`.
@@ -31,11 +31,14 @@ Este manual permite agregar fotos nuevas a la página **Proyectos** sin conocimi
 
 | Parte | Qué escribir | Ejemplo |
 |---|---|---|
-| `CATEGORIA` | Una de: `banos`, `cocinas`, `pisos-interiores`, `pisos-exteriores`, `materiales` | `banos` |
+| `CATEGORIA` | Una de: `banos`, `cocinas`, `pisos-interiores`, `pisos-exteriores`, `en-obra`, `materiales` | `banos` |
 | `ARCHIVO.jpg` | El nombre exacto del archivo subido (aparece **dos veces**) | `bano-las-condes-2026.jpg` |
 | `DESCRIPCION` | Qué se ve en la foto, para buscadores y personas con lector de pantalla | `Baño con porcelanato gris 60x120 en muros y piso` |
 | `TITULO` | Título corto | `Baño en Las Condes` |
 | `DETALLE` | Material o tipo de trabajo | `Porcelanato 60x120` |
+
+Si la foto es **vertical** (tomada con el celular de pie), cambia la primera línea por
+`<figure class="galeria__item galeria__item--vertical" data-categoria="CATEGORIA">` para que ocupe dos filas y no se recorte.
 
 4. Pulsa **Commit changes**.
 

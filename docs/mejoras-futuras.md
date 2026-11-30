@@ -4,7 +4,7 @@ Mejoras recomendadas para después de la práctica, ordenadas por impacto estima
 
 | # | Mejora | Beneficio | Esfuerzo |
 |---|---|---|---|
-| 1 | **Fotos reales de obras** en Proyectos, con comuna y material, reemplazando las imágenes del afiche | Es lo que más genera confianza. El sitio ya está preparado (ver `manual-galeria.md`) | Bajo |
+| 1 | **Más fotos reales de obras** (cocinas, pisos y la piscina terminada), con comuna y material, hasta reemplazar todas las imágenes del afiche | Es lo que más genera confianza. El sitio ya está preparado (ver `manual-galeria.md`) | Bajo |
 | 2 | **Perfil de empresa en Google (Google Business Profile)** con la dirección, el teléfono, las fotos y el enlace al sitio | Aparecer en Google Maps y en búsquedas como "instalación cerámica Providencia" | Bajo |
 | 3 | **Dominio propio `.cl`** y correo con ese dominio (p. ej. contacto@dominio.cl) | Imagen más profesional. El sitio ya soporta dominio propio (ver README) | Bajo |
 | 4 | **Testimonios de clientes reales**, con su autorización | Prueba social junto a las fotos | Bajo |

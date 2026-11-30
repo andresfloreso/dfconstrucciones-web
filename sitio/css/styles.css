@@ -544,6 +544,10 @@ picture source { display: none; }
 .filtros__estado { color: var(--gris); font-size: 0.92rem; min-height: 1.4em; margin-bottom: 1.2rem; }
 
 .galeria__item[hidden] { display: none; }
+.galeria--proyectos { grid-auto-flow: dense; }
+.galeria__item--vertical { grid-row: span 2; aspect-ratio: 2 / 3; }
+.galeria__item--vertical .galeria__enlace { position: absolute; inset: 0; }
+.galeria__item--vertical img { height: 100%; aspect-ratio: auto; }
 .galeria__enlace { display: block; cursor: zoom-in; }
 .galeria__enlace img { transition: transform 0.35s ease; }
 .galeria__enlace:hover img { transform: scale(1.04); }
