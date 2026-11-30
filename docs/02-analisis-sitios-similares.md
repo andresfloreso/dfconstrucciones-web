@@ -23,12 +23,12 @@ Revisar cómo se presentan en internet otros oferentes de instalación de cerám
 
 | Hallazgo | Decisión para el sitio de DF Construcciones | Dónde quedó |
 |---|---|---|
-| Los clientes cotizan sobre todo por WhatsApp y valoran la rapidez | WhatsApp como canal principal: botón flotante en todas las páginas y formulario que arma el mensaje | `js/main.js`, todas las páginas (RF06, RF09) |
-| El portafolio con fotos reales genera confianza | Página **Proyectos** con fotos reales, filtros y visor ampliado | `proyectos.html` (RF03, RF04) |
-| El retail explica el proceso y lo que incluye el servicio | Sección **"Terminaciones y remodelaciones"** con el proceso en 4 pasos (cotización, planificación, ejecución, entrega) | `servicios.html` (RF02) |
-| Las comunas y la cobertura son relevantes para el cliente | Cobertura **Región Metropolitana** en Contacto, pie de página y datos estructurados | `contacto.html`, JSON-LD (RF11, RNF03) |
+| Los clientes cotizan sobre todo por WhatsApp y valoran la rapidez | WhatsApp como canal principal: botón flotante en todas las páginas y formulario que arma el mensaje | `js/main.js`, todas las páginas (RF-11, RF-13) |
+| El portafolio con fotos reales genera confianza | Página **Proyectos** con fotos reales, filtros y visor ampliado | `proyectos.html` (RF-07, RF-08, RF-09) |
+| El retail explica el proceso y lo que incluye el servicio | Sección **"Terminaciones y remodelaciones"** con el proceso en 4 pasos (cotización, planificación, ejecución, entrega) | `servicios.html` (RF-05) |
+| Las comunas y la cobertura son relevantes para el cliente | Cobertura **Región Metropolitana** en Contacto, pie de página y datos estructurados | `contacto.html`, JSON-LD (RF-12, RNF-06) |
 | Los marketplaces muestran señales de confianza | Dirección de oficina, RUT de empresa formal (SPA), misión y visión. Testimonios quedan como mejora futura | `nosotros.html`, `docs/mejoras-futuras.md` |
-| La mayoría de los oferentes no tiene sitio propio | **Diferenciación**: sitio propio, rápido, con identidad visual basada en el afiche y posicionamiento en buscadores | Todo el sitio (RNF02, RNF03, RNF08) |
+| La mayoría de los oferentes no tiene sitio propio | **Diferenciación**: sitio propio, rápido, con identidad visual basada en el afiche y posicionamiento en buscadores | Todo el sitio (RNF-03, RNF-06, RNF-12) |
 
 ## Oportunidades para después de la práctica
 
