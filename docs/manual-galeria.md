@@ -31,7 +31,7 @@ Este manual permite agregar fotos nuevas a la página **Proyectos** sin conocimi
 
 | Parte | Qué escribir | Ejemplo |
 |---|---|---|
-| `CATEGORIA` | Una de: `banos`, `cocinas`, `pisos-interiores`, `pisos-exteriores`, `en-obra`, `materiales` | `banos` |
+| `CATEGORIA` | Una de: `banos`, `cocinas`, `pisos-interiores`, `pisos-exteriores`, `en-obra` | `banos` |
 | `ARCHIVO.jpg` | El nombre exacto del archivo subido (aparece **dos veces**) | `bano-las-condes-2026.jpg` |
 | `DESCRIPCION` | Qué se ve en la foto, para buscadores y personas con lector de pantalla | `Baño con porcelanato gris 60x120 en muros y piso` |
 | `TITULO` | Título corto | `Baño en Las Condes` |

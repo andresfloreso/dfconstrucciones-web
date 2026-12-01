@@ -553,6 +553,9 @@ picture source { display: none; }
 .galeria__item--vertical { grid-row: span 2; aspect-ratio: 2 / 3; }
 .galeria__item--vertical .galeria__enlace { position: absolute; inset: 0; }
 .galeria__item--vertical img { height: 100%; aspect-ratio: auto; }
+/* foto a fila completa: cierra la cuadrícula sin huecos; al filtrar vuelve a una celda */
+.galeria--proyectos:not(:has([hidden])) .galeria__item--ancha { grid-column: 1 / -1; }
+.galeria--proyectos:not(:has([hidden])) .galeria__item--ancha img { aspect-ratio: 5 / 2; object-position: bottom; }
 .galeria__enlace { display: block; cursor: zoom-in; }
 .galeria__enlace img { transition: transform 0.35s ease; }
 .galeria__enlace:hover img { transform: scale(1.04); }
