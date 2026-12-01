@@ -22,3 +22,7 @@ Datos que no se conocen y que por eso **no aparecen en el sitio**. Esta lista si
 | `constructoras.html` | Cumplimiento de plazos / Coordinación con el jefe de obra | Que las tarjetas describen cómo se trabaja realmente | Son compromisos ante una empresa |
 | `trabaja-con-nosotros.html` | Qué valoramos | Que las descripciones de las cuatro tarjetas reflejan lo que se busca | Orientan a quien postula |
 | `trabaja-con-nosotros.html` | Formulario de postulación | Que las postulaciones lleguen al mismo WhatsApp y correo que las cotizaciones, y que se responderá por WhatsApp | La página lo promete: "Te contactaremos por WhatsApp" |
+
+## Fotos por solicitar
+
+- Fotos de baja resolución: banos.jpg, cocinas.jpg, pisos-interiores.jpg y pisos-exteriores.jpg (308–394 px) se ven blandas en PC; solicitar fotos originales en mayor resolución.
