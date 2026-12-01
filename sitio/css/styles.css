@@ -382,7 +382,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .valor p { color: var(--gris); font-size: 0.97rem; margin: 0; }
 
 .marco-foto { box-shadow: 14px 14px 0 var(--naranja); }
-.marco-foto img { width: 100%; height: auto; }
+.marco-foto img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 
 /* ---------- Servicios (página) ---------- */
 .detalle {
