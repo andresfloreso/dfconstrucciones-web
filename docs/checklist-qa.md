@@ -32,7 +32,9 @@ Usar antes de cada entrega o cambio importante. Marcar cada punto como ✅ (cump
 ## 4. Contacto
 
 - [ ] "Llamar" y "Llámanos" abren el marcador del teléfono en el celular.
-- [ ] El botón flotante y "WhatsApp" abren un chat con el número correcto.
+- [ ] El botón flotante (escritorio) y "WhatsApp" abren un chat con el número correcto.
+- [ ] En celular, la barra inferior (Llamar · WhatsApp · Cotizar) está siempre visible, no tapa el final de la página y reemplaza al botón flotante.
+- [ ] En celular, "WhatsApp" de la barra abre el chat con el mensaje escrito y "Cotizar" abre en el formulario.
 - [ ] Formulario vacío → muestra el mensaje de error y marca los campos obligatorios.
 - [ ] "Enviar por WhatsApp" abre WhatsApp con nombre, teléfono, comuna, servicio y detalle.
 - [ ] "Enviar por correo" abre la app de correo con el asunto y el cuerpo completos.
@@ -58,6 +60,7 @@ Usar antes de cada entrega o cambio importante. Marcar cada punto como ✅ (cump
 
 - [ ] Cada filtro muestra solo las fotos de su categoría, y "Todos" las muestra todas.
 - [ ] Al pulsar una foto se abre el visor ampliado.
+- [ ] En celular, los filtros y el carrusel de Inicio y Constructoras se deslizan con el dedo.
 - [ ] En el visor funcionan las flechas ‹ › (y las del teclado), el botón ✕, la tecla Esc y el clic fuera de la foto.
 
 ## 6. Dispositivos y navegadores

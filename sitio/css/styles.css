@@ -609,6 +609,11 @@ picture source { display: none; }
 .whatsapp-flotante svg { width: 32px; height: 32px; fill: var(--blanco); }
 .whatsapp-flotante:hover { background: #136239; }
 
+/* ---------- Solo celular (se activan en el bloque de 600 px) ---------- */
+.solo-movil,
+.barra-movil,
+.visor__detalle { display: none; }
+
 /* ---------- 404 ---------- */
 .pagina-404 { min-height: 100vh; display: grid; align-items: center; }
 
@@ -622,6 +627,10 @@ picture source { display: none; }
 @keyframes asentar {
   from { opacity: 0; transform: translateY(-14px); }
   to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
 
 /* ---------- Responsive ---------- */
@@ -666,13 +675,201 @@ picture source { display: none; }
 }
 
 @media (max-width: 600px) {
-  .servicios,
   .valores,
-  .galeria,
   .razones,
   .pie__grilla,
-  .pasos,
   .mision,
   .formulario__fila { grid-template-columns: 1fr; }
   .marca img { height: 56px; width: 56px; }
+}
+
+/* ---------- Celular: menos desplazamiento y menos toques ---------- */
+@media (max-width: 600px) {
+  :root { --barra: 60px; }
+
+  /* los anclajes y el foco no quedan bajo el encabezado ni bajo la barra */
+  html { scroll-padding: 92px 0 calc(var(--barra) + env(safe-area-inset-bottom) + 12px); }
+  body { padding-bottom: calc(var(--barra) + env(safe-area-inset-bottom)); }
+  .pagina-404 { margin-bottom: calc(0px - var(--barra) - env(safe-area-inset-bottom)); } /* la 404 no tiene barra */
+
+  /* barra de acciones (reemplaza al botón flotante y a la banda final) */
+  .whatsapp-flotante,
+  .llamado { display: none; }
+  .barra-movil {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 60;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    padding-bottom: env(safe-area-inset-bottom);
+    background: var(--carbon);
+    box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.25);
+  }
+  .barra-movil a {
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 2px;
+    height: var(--barra);
+    font-weight: 700;
+    font-size: 0.82rem;
+    line-height: 1.2;
+    text-decoration: none;
+    color: var(--blanco);
+  }
+  .barra-movil svg { width: 22px; height: 22px; fill: currentColor; }
+  .barra-movil a:nth-child(2) { background: #1a7f4b; }
+  .barra-movil .barra-movil__principal { background: var(--naranja-fuerte); }
+  .barra-movil a:focus-visible { outline-color: var(--blanco); outline-offset: -5px; }
+
+  .solo-movil { display: flex; }
+  .solo-escritorio { display: none; }
+  .cabecera-pagina .solo-movil { margin-top: 1.1rem; }
+
+  /* ritmo general */
+  h1 { font-size: 2.1rem; }
+  h2 { font-size: 1.55rem; }
+  .cabecera-pagina { padding-block: 1.6rem; }
+  .cabecera-pagina h1 { font-size: 1.9rem; }
+  .seccion { padding-block: 2rem; }
+  .seccion__cabecera { margin-bottom: 1.2rem; }
+  .seccion__cabecera p { margin-bottom: 0; }
+  .acciones { margin-top: 1.2rem; }
+
+  /* inicio */
+  .heroe__grilla { gap: 1.3rem; padding-block: 1.6rem; }
+  .heroe__antetitulo { margin-bottom: 0.4rem; font-size: 0.95rem; }
+  .heroe__firma { margin-top: 0.6rem; font-size: 1.4rem; }
+  .heroe .boton--contorno { display: none; }
+  .mosaico { grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 4px; }
+  .mosaico::after { display: none; }
+
+  .servicio { padding: 1rem 0.9rem; }
+  .servicio__icono { width: 44px; height: 44px; margin-bottom: 0.7rem; }
+  .servicio__icono svg { width: 24px; height: 24px; }
+  .servicio h3 { font-size: 1.08rem; }
+  .servicio p { font-size: 0.9rem; line-height: 1.45; }
+
+  .dos-columnas { gap: 1.2rem; }
+  .razones { gap: 0.7rem; }
+  .razones li { grid-template-columns: 24px 1fr; gap: 0.7rem; }
+  .razones svg { width: 24px; height: 24px; }
+  .razones strong { font-size: 1.02rem; line-height: 1.35; }
+  .razones span { display: block; font-size: 0.9rem; line-height: 1.4; }
+
+  /* carrusel: se desliza con el dedo y deja ver el borde de la foto siguiente */
+  .galeria--carrusel {
+    display: flex;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1.25rem;
+    scrollbar-width: none;
+  }
+  .galeria--carrusel::-webkit-scrollbar { display: none; }
+  .galeria--carrusel figure { flex: 0 0 82%; scroll-snap-align: start; }
+  .galeria--carrusel:focus-visible { outline-offset: -3px; }
+
+  /* proyectos */
+  .galeria--proyectos:not(.galeria--carrusel) figcaption {
+    padding: 0.3rem 1rem 0.3rem 0.6rem;
+    font-size: 0.8rem;
+    line-height: 1.25;
+    border-top-width: 3px;
+  }
+  .galeria--proyectos:not(.galeria--carrusel) figcaption span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .visor__detalle { display: block; font-weight: 400; font-size: 0.9rem; color: #d2d5da; }
+
+  .filtros {
+    flex-wrap: nowrap;
+    margin-inline: -1.25rem;
+    padding: 6px 1.25rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: 1.25rem;
+    scrollbar-width: none;
+    /* se desvanece en los bordes en vez de cortar un filtro */
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 1.25rem calc(100% - 2.5rem), transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 1.25rem calc(100% - 2.5rem), transparent);
+  }
+  .filtros::-webkit-scrollbar { display: none; }
+  .filtros::after { content: ""; flex: 0 0 1.25rem; }
+  .filtro { flex: none; min-height: 44px; scroll-snap-align: start; }
+  .filtros__estado { margin-bottom: 0.6rem; }
+  .filtros__estado:empty { min-height: 0; margin: 0; }
+
+  /* servicios */
+  .detalle { gap: 0.8rem; padding-block: 1.3rem; }
+  .detalle__foto img { aspect-ratio: 5 / 2; }
+  .detalle h2 { margin-bottom: 0.3em; }
+  .detalle p { margin-bottom: 0.5em; }
+  .detalle ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; font-size: 0.95rem; }
+  .detalle li { margin: 0; }
+  .extra { padding-block: 1.6rem; }
+  .pasos { margin-top: 1.2rem; }
+  .pasos li { padding: 0.9rem; }
+  .pasos li::before { margin-bottom: 0; font-size: 1.3rem; }
+  .pasos strong { font-size: 1.05rem; }
+  .pasos span { display: block; font-size: 0.9rem; line-height: 1.4; }
+
+  /* nosotros, constructoras y trabaja con nosotros */
+  .valores { margin-top: 1.2rem; }
+  .valor { padding: 0.9rem 1rem; }
+  .valor h3 { margin-bottom: 0.25em; }
+  .mision { gap: 0.8rem; }
+  .mision h2::before { margin-bottom: 0.6rem; }
+  .marco-foto { box-shadow: 8px 8px 0 var(--naranja); margin-right: 8px; }
+  .marco-foto img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+  /* contacto: Llamar y WhatsApp ya están en la barra */
+  .contacto { gap: 1.5rem; }
+  .ficha { padding: 1.2rem 1.3rem; }
+  .ficha h2 { font-size: 1.3rem; margin-bottom: 0.3em; }
+  .ficha__telefono { margin-bottom: 0.4rem; }
+  .ficha__datos { margin-bottom: 0; }
+  .ficha__datos dd { font-size: 0.95rem; }
+  .ficha__firma { margin-top: 0.8rem; font-size: 1.35rem; }
+  .ficha .acciones { display: none; }
+  .formulario { gap: 0.9rem; }
+  .formulario h2 { margin-bottom: 0; }
+  .formulario__fila { gap: 0.9rem; }
+  .formulario__error:empty { min-height: 0; }
+  .campo { gap: 0.25rem; }
+  .campo input,
+  .campo select,
+  .campo textarea { padding: 0.7rem 0.9rem; }
+  .campo textarea { min-height: 110px; }
+
+  /* pie */
+  .pie { padding-top: 1.6rem; }
+  .pie__grilla { gap: 1.2rem; padding-bottom: 1.2rem; }
+  .pie__grilla p { margin-bottom: 0; }
+  .pie__titulo { margin-bottom: 0.4em; }
+  .pie nav ul { columns: 2; }
+  .pie__legal { padding-block: 0.8rem; }
+}
+
+/* el contenido respeta la muesca del celular en horizontal (viewport-fit=cover) */
+body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+
+@media (max-width: 600px) and (prefers-reduced-motion: no-preference) {
+  .galeria--carrusel,
+  .filtros { scroll-behavior: smooth; }
+}
+
+@media (max-width: 600px) and (prefers-reduced-motion: reduce) {
+  .galeria--carrusel,
+  .filtros { scroll-behavior: auto; scroll-snap-type: none; }
+  .galeria__enlace img { transition: none; }
 }

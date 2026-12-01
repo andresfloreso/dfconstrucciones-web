@@ -56,7 +56,11 @@ if (galeria && filtros.length) {
   };
 
   filtros.forEach((boton) => {
-    boton.addEventListener("click", () => aplicarFiltro(boton.dataset.filtro, boton));
+    boton.addEventListener("click", () => {
+      aplicarFiltro(boton.dataset.filtro, boton);
+      // en celular los filtros se deslizan: deja a la vista el elegido
+      boton.scrollIntoView({ block: "nearest", inline: "center" });
+    });
   });
 }
 
@@ -90,6 +94,14 @@ if (galeria && typeof HTMLDialogElement === "function") {
     imgVisor.src = enlace.href;
     imgVisor.alt = miniatura ? miniatura.alt : "";
     textoVisor.textContent = titulo ? titulo.firstChild.textContent.trim() : "";
+    // en celular la galería muestra solo el título; el detalle se lee aquí
+    const detalle = titulo?.querySelector("span");
+    if (detalle) {
+      const linea = document.createElement("span");
+      linea.className = "visor__detalle";
+      linea.textContent = detalle.textContent;
+      textoVisor.append(linea);
+    }
   };
 
   galeria.addEventListener("click", (e) => {
@@ -114,6 +126,20 @@ if (galeria && typeof HTMLDialogElement === "function") {
     if (e.key === "ArrowRight") mostrar(actual + 1);
   });
 }
+
+/* ---------- Carrusel (solo celular): se puede recorrer con el teclado ---------- */
+document.querySelectorAll("[data-carrusel]").forEach((carrusel) => {
+  const actualizar = () => {
+    if (carrusel.scrollWidth > carrusel.clientWidth) {
+      carrusel.tabIndex = 0;
+      carrusel.setAttribute("role", "region");
+      carrusel.setAttribute("aria-label", `${carrusel.dataset.carrusel}, desliza para ver más`);
+    } else {
+      ["tabindex", "role", "aria-label"].forEach((a) => carrusel.removeAttribute(a));
+    }
+  };
+  new ResizeObserver(actualizar).observe(carrusel);
+});
 
 /* ---------- Formularios de cotización y postulación: WhatsApp o correo ---------- */
 // Cada formulario define sus textos; "campos" es [name, etiqueta] en el orden del mensaje.

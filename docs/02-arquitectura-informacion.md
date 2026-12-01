@@ -31,9 +31,9 @@ El sitio ofrece tres caminos según la urgencia del cliente:
 
 | Camino | Pasos desde cualquier página | Cuándo lo usa el cliente |
 |---|---|---|
-| Llamar | 1 (botón "Llámanos" o el número) | Quiere hablar ahora |
-| WhatsApp directo | 1 (botón flotante) | Prefiere escribir y enviar fotos de su espacio |
-| Formulario de cotización | 3 (Pedir cotización → completar → enviar) | Quiere dejar los detalles ordenados. Elige recibir la respuesta por WhatsApp o por correo |
+| Llamar | 1 (barra inferior en celular; botón "Llámanos" o el número) | Quiere hablar ahora |
+| WhatsApp directo | 1 (barra inferior en celular; botón flotante en escritorio) | Prefiere escribir y enviar fotos de su espacio |
+| Formulario de cotización | 3 (Pedir cotización, o Cotizar en la barra del celular → completar → enviar) | Quiere dejar los detalles ordenados. Elige recibir la respuesta por WhatsApp o por correo |
 
 Además, cada público nuevo tiene su propio flujo:
 
@@ -43,5 +43,42 @@ Además, cada público nuevo tiene su propio flujo:
 | Postulación ceramista | Maestro ceramista que busca trabajo | 3 (Trabaja con nosotros en el pie o en Inicio → completar → enviar) | Nombre y teléfono | WhatsApp, o correo con asunto "Postulación ceramista: \<nombre\>", con las especialidades marcadas como lista |
 
 Los formularios no guardan datos en ningún servidor: arman el mensaje y lo abren en WhatsApp o en la app de correo de quien escribe. Así se evita manejar datos personales y no hace falta un backend (ver RNF-07 en `01-requerimientos.md`).
+
+## Ajustes por revisión del supervisor (semana 7)
+
+Al revisar el sitio en su celular, el supervisor comentó: "está bonito, pero en el celular aburre scrollear tanto, y un cliente no querría tocar tantos botones". Los cambios se aplican solo hasta 600 px de ancho; a 1366 px las 8 páginas quedaron idénticas, comparadas píxel a píxel.
+
+**Altura de página en celular** (390 × 844, `document.body.scrollHeight`, en px; incluye los 60 px reservados para la barra):
+
+| Página | Antes | Después | Reducción |
+|---|---|---|---|
+| Inicio | 5.361 | 2.980 | −44 % |
+| Sobre nosotros | 3.778 | 2.808 | −26 % |
+| Servicios | 5.003 | 3.092 | −38 % |
+| Proyectos | 5.340 | 1.948 | −64 % |
+| Constructoras | 5.158 | 3.667 | −29 % |
+| Contacto | 2.875 | 2.193 | −24 % |
+| Trabaja con nosotros | 3.956 | 3.186 | −19 % |
+| Página 404 | 844 | 844 | 0 % |
+| **Total** | **32.315** | **20.718** | **−36 %** |
+
+**Desde Inicio hasta WhatsApp con una cotización** (no cuenta las teclas al escribir):
+
+| Camino | Antes | Después | Diferencia |
+|---|---|---|---|
+| WhatsApp con el mensaje de cotización ya escrito | 4 toques (solo por el formulario; el botón flotante abría un chat vacío) | 1 toque (WhatsApp en la barra) | −75 % |
+| Formulario completo (abrir, nombre, mensaje, enviar) | 4 toques | 4 toques | 0 % |
+| Desplazamiento hasta el formulario, al abrir Contacto | 1.014 px | 0 px (Cotizar abre en el formulario) | −100 % |
+
+El formulario conserva sus 4 toques porque se mantienen los dos datos obligatorios; lo que se eliminó es el desplazamiento.
+
+| Cambio | Por qué |
+|---|---|
+| Barra fija: Llamar · WhatsApp · Cotizar, en vez del botón flotante | Las tres acciones quedan a un toque desde cualquier punto. En Constructoras, Cotizar baja a su propio formulario; en Trabaja con nosotros, el botón es Postular |
+| Se quita la banda "Cuéntanos tu proyecto" | Su único botón repetía Cotizar, que ahora está siempre a la vista |
+| Inicio: portada compacta, servicios en 2 columnas, razones compactas y trabajos en carrusel | Conserva todos los textos y fotos |
+| Proyectos: 2 columnas y filtros en una fila deslizable | El detalle de cada foto se lee en el visor |
+| Servicios: foto más baja y lista compacta, sin `<details>` | Plegar el contenido agregaría toques |
+| Constructoras y Trabaja con nosotros: "Cotizar ahora" y "Postular" arriba | El formulario queda a un toque |
 
 Los diagramas fuente están en `diagramas/*.mmd` (Mermaid). Para regenerarlos se usa `npx -y @mermaid-js/mermaid-cli -i mapa.mmd -o mapa.png -b white -s 2`.

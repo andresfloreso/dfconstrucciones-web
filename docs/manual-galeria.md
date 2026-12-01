@@ -24,7 +24,7 @@ Este manual permite agregar fotos nuevas a la página **Proyectos** sin conocimi
 
 ```html
           <figure class="galeria__item" data-categoria="CATEGORIA">
-            <a class="galeria__enlace" href="img/fotos/ARCHIVO.jpg"><img src="img/fotos/ARCHIVO.jpg" alt="DESCRIPCION" data-sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
+            <a class="galeria__enlace" href="img/fotos/ARCHIVO.jpg"><img src="img/fotos/ARCHIVO.jpg" alt="DESCRIPCION" data-sizes="(max-width: 960px) 50vw, 380px" loading="lazy" decoding="async"></a>
             <figcaption>TITULO<span>DETALLE</span></figcaption>
           </figure>
 ```
