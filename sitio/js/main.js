@@ -115,7 +115,7 @@ if (galeria && typeof HTMLDialogElement === "function") {
   });
 }
 
-/* ---------- Formularios de cotización: WhatsApp o correo ---------- */
+/* ---------- Formularios de cotización y postulación: WhatsApp o correo ---------- */
 // Cada formulario define sus textos; "campos" es [name, etiqueta] en el orden del mensaje.
 // Los obligatorios son los que llevan "required" en el HTML y los vacíos no se envían.
 const FORMULARIOS = {
@@ -146,12 +146,31 @@ const FORMULARIOS = {
     ],
     asunto: (datos) => `Cotización constructora: ${datos.empresa}`,
   },
+  "form-postulacion": {
+    saludo: "Hola, quiero postular como maestro ceramista en DF Construcciones SPA.",
+    error: "Completa tu nombre y tu teléfono.",
+    campos: [
+      ["nombre", "Nombre"],
+      ["telefono", "Teléfono"],
+      ["comuna", "Comuna"],
+      ["experiencia", "Años de experiencia"],
+      ["especialidad[]", "Especialidad"],
+      ["herramientas", "Herramientas propias"],
+      ["mensaje", "Mensaje"],
+    ],
+    asunto: (datos) => `Postulación ceramista: ${datos.nombre}`,
+  },
 };
 
-// Valor listo para el mensaje; las fechas pasan de aaaa-mm-dd a dd-mm-aaaa
-const valorCampo = (campo) => {
-  const valor = campo.value.trim();
-  return campo.type === "date" ? valor.split("-").reverse().join("-") : valor;
+// Valor listo para el mensaje: las casillas marcadas se unen en una lista
+// y las fechas pasan de aaaa-mm-dd a dd-mm-aaaa
+const valorCampo = (formulario, name) => {
+  const valor = new FormData(formulario)
+    .getAll(name)
+    .map((v) => v.trim())
+    .filter(Boolean)
+    .join(", ");
+  return formulario.elements[name].type === "date" ? valor.split("-").reverse().join("-") : valor;
 };
 
 const activarFormulario = (formulario, config) => {
@@ -183,7 +202,7 @@ const activarFormulario = (formulario, config) => {
     const datos = {};
     const lineas = [config.saludo];
     config.campos.forEach(([name, etiqueta]) => {
-      datos[name] = valorCampo(formulario.elements[name]);
+      datos[name] = valorCampo(formulario, name);
       if (datos[name]) lineas.push(`${etiqueta}: ${datos[name]}`);
     });
 
