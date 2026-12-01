@@ -6,12 +6,12 @@
 | **Área** | Departamento de Desarrollo Tecnológico |
 | **Elaborado por** | Andrés Flores Oporto (estudiante en práctica, Analista Programador) |
 | **Validado por** | Domingo Antonio Flores Moreno (Contratista, supervisor) |
-| **Versión** | 1.1 |
+| **Versión** | 1.2 |
 | **Estado** | Validado _(fecha de validación: ____/____/2026)_ |
 
 ## 1. Contexto
 
-DF Construcciones SPA es una empresa de la Región Metropolitana que instala cerámicas, porcelanatos y revestimientos, y realiza terminaciones en obras residenciales y comerciales. Hoy los clientes llegan sobre todo por recomendación y contacto directo. La empresa no tiene presencia digital propia.
+DF Construcciones SPA es una empresa de la Región Metropolitana que instala cerámicas, porcelanatos y revestimientos, y realiza terminaciones en obras residenciales y comerciales. Hoy los clientes llegan sobre todo por recomendación y contacto directo. La empresa no tiene presencia digital propia. Las necesidades B2B (empresas constructoras) y de reclutamiento de maestros ceramistas se definieron en las reuniones de las semanas 1 a 3 con el supervisor.
 
 ## 2. Objetivos del sitio
 
@@ -21,6 +21,8 @@ DF Construcciones SPA es una empresa de la Región Metropolitana que instala cer
 | OBJ-2 | Mostrar trabajos realizados para generar confianza. |
 | OBJ-3 | Facilitar la solicitud de cotización desde el celular, en pocos pasos. |
 | OBJ-4 | Mejorar la visibilidad de la empresa en buscadores (SEO local). |
+| OBJ-5 | Captar empresas constructoras que subcontratan la instalación de cerámicas y porcelanatos. |
+| OBJ-6 | Atraer maestros ceramistas que quieran trabajar bajo el contratista. |
 
 ## 3. Usuarios
 
@@ -29,6 +31,8 @@ DF Construcciones SPA es una empresa de la Región Metropolitana que instala cer
 | Particular que remodela su casa (baño, cocina, terraza) | Saber si la empresa hace el trabajo, ver ejemplos y cotizar | Celular |
 | Administrador de oficina o local comercial | Comprobar la seriedad de la empresa y contactarla | Escritorio y celular |
 | Cliente recomendado | Confirmar datos de contacto | Celular (llega desde WhatsApp) |
+| Empresa constructora (jefe o administrador de obra) | Ver obras terminadas y cotizar la instalación como subcontrato | Escritorio y celular |
+| Maestro ceramista que busca trabajo | Saber qué se valora y postular en pocos pasos | Celular |
 | Supervisor (contratista) | Agregar fotos de obras sin depender de un programador | Celular o PC |
 
 ## 4. Priorización
@@ -44,8 +48,8 @@ Se usa el método **MoSCoW**:
 | ID | Requerimiento | Prioridad | Criterio de aceptación | Implementación |
 |---|---|---|---|---|
 | RF-01 | El sitio tiene las páginas Inicio, Sobre nosotros, Servicios, Proyectos y Contacto, cada una en su propio archivo HTML. | M | Las 5 páginas existen y son accesibles desde el menú. | `sitio/*.html` |
-| RF-02 | Menú de navegación fijo en todas las páginas, con la página actual destacada y botón "Llámanos". | M | El menú aparece en las 5 páginas; `aria-current` marca la actual. | Encabezado de cada página |
-| RF-03 | Menú desplegable en celulares. | M | Bajo 820 px el menú se abre y se cierra con el botón y con la tecla Esc. | `js/main.js` (menú móvil) |
+| RF-02 | Menú de navegación fijo en todas las páginas, con la página actual destacada y botón "Llámanos". | M | El menú aparece en todas las páginas, salvo la 404; `aria-current` marca la actual si está en el menú. | Encabezado de cada página |
+| RF-03 | Menú desplegable en celulares. | M | Hasta 960 px de ancho el menú se abre y se cierra con el botón y con la tecla Esc. | `js/main.js` (menú móvil) |
 | RF-04 | La portada presenta la especialidad, los servicios, las razones para elegir la empresa y una muestra de trabajos. | M | Las 4 secciones son visibles en Inicio. | `sitio/index.html` |
 | RF-05 | La página Servicios detalla baños, cocinas, pisos interiores, pisos exteriores, y terminaciones y remodelaciones. | M | Cada servicio tiene foto, descripción y lista de alcances. | `sitio/servicios.html` |
 | RF-06 | Sobre nosotros muestra la presentación, la misión, la visión y la forma de trabajar. | S | Misión y visión coinciden con el plan de trabajo. | `sitio/nosotros.html` |
@@ -58,6 +62,8 @@ Se usa el método **MoSCoW**:
 | RF-13 | Botón flotante de WhatsApp visible en todas las páginas. | S | Está fijo abajo a la derecha en escritorio y celular. | Pie de cada página + CSS |
 | RF-14 | Página de error 404 con regreso al inicio. | C | Una dirección inexistente muestra la página 404 con estilos. | `sitio/404.html` |
 | RF-15 | El supervisor puede agregar fotos de obras sin programar. | S | Siguiendo el manual, una foto nueva queda publicada sin ayuda. | `docs/manual-galeria.md` + build |
+| RF-16 | Página Para constructoras con la oferta de subcontrato, fotos de obras y formulario de cotización B2B que se envía por **WhatsApp** o por **correo**. | M | Es accesible desde el menú; valida empresa, nombre de contacto y detalle; abre WhatsApp o la app de correo con todos los datos ingresados. | `sitio/constructoras.html` + `js/main.js` (formulario) |
+| RF-17 | Página Trabaja con nosotros con lo que se valora y formulario de postulación para maestros ceramistas que se envía por **WhatsApp** o por **correo**. | M | Es accesible desde el pie y desde Inicio; valida nombre y teléfono; abre WhatsApp o la app de correo con todos los datos, y las especialidades marcadas llegan como lista. | `sitio/trabaja-con-nosotros.html` + `js/main.js` (formulario) |
 
 ## 6. Requerimientos no funcionales
 

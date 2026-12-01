@@ -22,8 +22,9 @@ Usar antes de cada entrega o cambio importante. Marcar cada punto como ✅ (cump
 
 ## 3. Navegación
 
-- [ ] Los 5 enlaces del menú llevan a la página correcta, y la página actual queda marcada.
+- [ ] Los 6 enlaces del menú llevan a la página correcta, y la página actual queda marcada.
 - [ ] El logo lleva al inicio.
+- [ ] "Trabaja con nosotros" abre su página desde el pie de todas las páginas y desde Inicio.
 - [ ] Todos los botones "Pedir cotización" llevan a Contacto.
 - [ ] Una dirección inexistente (p. ej. `/no-existe`) muestra la página 404 con estilos.
 - [ ] En celular, el menú se abre y se cierra con el botón y con la tecla Esc.
@@ -36,6 +37,22 @@ Usar antes de cada entrega o cambio importante. Marcar cada punto como ✅ (cump
 - [ ] "Enviar por WhatsApp" abre WhatsApp con nombre, teléfono, comuna, servicio y detalle.
 - [ ] "Enviar por correo" abre la app de correo con el asunto y el cuerpo completos.
 - [ ] El enlace de la oficina abre Google Maps.
+
+### Cotización de constructoras (`#form-constructora`)
+
+- [ ] Vacío → muestra el mensaje de error, marca empresa, nombre de contacto y detalle, y no abre nada.
+- [ ] Lleno, "Enviar por WhatsApp" → abre WhatsApp con empresa, contacto, teléfono, comuna, tipo de obra, m², fecha de inicio (dd-mm-aaaa) y detalle.
+- [ ] Lleno, "Enviar por correo" → abre la app de correo con el asunto "Cotización constructora: \<empresa\>" y los mismos datos.
+- [ ] Solo los obligatorios → el mensaje no incluye líneas vacías ni "Seleccione una opción".
+
+### Postulación de ceramistas (`#form-postulacion`)
+
+- [ ] Vacío → muestra el mensaje de error, marca nombre y teléfono, y no abre nada.
+- [ ] Lleno, "Enviar por WhatsApp" → abre WhatsApp con nombre, teléfono, comuna, años de experiencia, especialidad, herramientas propias y mensaje.
+- [ ] Lleno, "Enviar por correo" → abre la app de correo con el asunto "Postulación ceramista: \<nombre\>" y los mismos datos.
+- [ ] Varias casillas marcadas → llegan como lista, p. ej. "Especialidad: Pisos, Gran formato, Piscinas".
+- [ ] Ninguna casilla marcada → el mensaje no incluye la línea "Especialidad".
+- [ ] Se ve la nota "Te contactaremos por WhatsApp. DF Construcciones nunca pide pagos ni datos bancarios para postular."
 
 ## 5. Proyectos
 

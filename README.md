@@ -11,7 +11,9 @@ Desarrollado por Andrés Flores Oporto en el Departamento de Desarrollo Tecnoló
 | Sobre nosotros | `sitio/nosotros.html` | Presentación, misión, visión y forma de trabajo |
 | Servicios | `sitio/servicios.html` | Baños, cocinas, pisos interiores y exteriores, terminaciones y proceso de trabajo |
 | Proyectos | `sitio/proyectos.html` | Galería con filtros por categoría y visor de fotos |
+| Para constructoras | `sitio/constructoras.html` | Subcontrato de instalación, fotos de obras y formulario de cotización B2B (envío por WhatsApp o correo) |
 | Contacto | `sitio/contacto.html` | Teléfono, correo, oficina y formulario de cotización (envío por WhatsApp o correo) |
+| Trabaja con nosotros | `sitio/trabaja-con-nosotros.html` | Formulario de postulación para maestros ceramistas (envío por WhatsApp o correo); enlazada desde el pie e Inicio |
 | Error 404 | `sitio/404.html` | Página para direcciones inexistentes |
 
 Características técnicas:

@@ -1,9 +1,12 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Arial", "primaryColor": "#ffffff", "primaryTextColor": "#25282c", "primaryBorderColor": "#25282c", "lineColor": "#666b72", "clusterBkg": "#f6f5f2", "clusterBorder": "#25282c", "edgeLabelBackground": "#ffffff"}}}%%
 flowchart TD
   H["Inicio<br/><small>index.html</small>"]:::home
   H --> N["Sobre nosotros<br/><small>Presentación · Misión · Visión · Cómo trabajamos</small>"]
   H --> S["Servicios<br/><small>Baños · Cocinas · Pisos interiores · Pisos exteriores · Terminaciones · Proceso</small>"]
   H --> P["Proyectos<br/><small>Galería con filtros · Visor de fotos</small>"]
+  H --> K["Constructoras<br/><small>Qué ofrecemos · Obras · Cotización B2B</small>"]:::cta
   H --> C["Contacto<br/><small>Ficha de contacto · Formulario de cotización</small>"]:::cta
+  H -.-> T["Trabaja con nosotros<br/><small>Pie + enlace en Inicio<br/>Qué valoramos · Formulario de postulación</small>"]
   subgraph G["Elementos globales (todas las páginas)"]
     direction LR
     E1["Encabezado y menú<br/>+ botón Llámanos"]
