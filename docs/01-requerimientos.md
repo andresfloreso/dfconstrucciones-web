@@ -7,7 +7,7 @@
 | **Elaborado por** | Andrés Flores Oporto (estudiante en práctica, Analista Programador) |
 | **Validado por** | Domingo Antonio Flores Moreno (Contratista, supervisor) |
 | **Versión** | 1.2 |
-| **Estado** | Validado _(fecha de validación: ____/____/2026)_ |
+| **Estado** | Pendiente de validación (versión 1.2) _(fecha de validación: ____/____/2026)_ |
 
 ## 1. Contexto
 

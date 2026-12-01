@@ -62,14 +62,14 @@ Usar antes de cada entrega o cambio importante. Marcar cada punto como ✅ (cump
 
 ## 6. Dispositivos y navegadores
 
-| Dispositivo / navegador | Inicio | Servicios | Proyectos | Contacto | Observaciones |
-|---|---|---|---|---|---|
-| Android – Chrome | | | | | |
-| iPhone – Safari | | | | | |
-| PC – Chrome | | | | | |
-| PC – Edge | | | | | |
-| PC – Firefox | | | | | |
-| Tablet (vertical) | | | | | |
+| Dispositivo / navegador | Inicio | Servicios | Proyectos | Contacto | Constructoras | Trabaja con nosotros | Observaciones |
+|---|---|---|---|---|---|---|---|
+| Android – Chrome | | | | | | | |
+| iPhone – Safari | | | | | | | |
+| PC – Chrome | | | | | | | |
+| PC – Edge | | | | | | | |
+| PC – Firefox | | | | | | | |
+| Tablet (vertical) | | | | | | | |
 
 - [ ] No hay desplazamiento horizontal en ningún tamaño de pantalla.
 - [ ] El texto se lee sin hacer zoom en el celular.
