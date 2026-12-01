@@ -115,12 +115,48 @@ if (galeria && typeof HTMLDialogElement === "function") {
   });
 }
 
-/* ---------- Formulario de cotización: WhatsApp o correo ---------- */
-const formulario = document.querySelector("#form-contacto");
+/* ---------- Formularios de cotización: WhatsApp o correo ---------- */
+// Cada formulario define sus textos; "campos" es [name, etiqueta] en el orden del mensaje.
+// Los obligatorios son los que llevan "required" en el HTML y los vacíos no se envían.
+const FORMULARIOS = {
+  "form-contacto": {
+    saludo: "Hola, quiero cotizar un trabajo con DF Construcciones SPA.",
+    error: "Completa tu nombre y cuéntanos qué necesitas.",
+    campos: [
+      ["nombre", "Nombre"],
+      ["telefono", "Teléfono"],
+      ["comuna", "Comuna"],
+      ["servicio", "Servicio"],
+      ["mensaje", "Detalle"],
+    ],
+    asunto: (datos) => `Cotización: ${datos.servicio} — ${datos.nombre}`,
+  },
+  "form-constructora": {
+    saludo: "Hola, represento a una empresa constructora y quiero cotizar una instalación con DF Construcciones SPA.",
+    error: "Complete la empresa, el nombre de contacto y el detalle de la obra.",
+    campos: [
+      ["empresa", "Empresa"],
+      ["contacto", "Contacto"],
+      ["telefono", "Teléfono"],
+      ["comuna", "Comuna de la obra"],
+      ["tipoObra", "Tipo de obra"],
+      ["metros", "m² aproximados"],
+      ["inicio", "Fecha estimada de inicio"],
+      ["detalle", "Detalle"],
+    ],
+    asunto: (datos) => `Cotización constructora: ${datos.empresa}`,
+  },
+};
 
-if (formulario) {
+// Valor listo para el mensaje; las fechas pasan de aaaa-mm-dd a dd-mm-aaaa
+const valorCampo = (campo) => {
+  const valor = campo.value.trim();
+  return campo.type === "date" ? valor.split("-").reverse().join("-") : valor;
+};
+
+const activarFormulario = (formulario, config) => {
   const error = formulario.querySelector(".formulario__error");
-  const obligatorios = [formulario.nombre, formulario.mensaje];
+  const obligatorios = [...formulario.querySelectorAll("[required]")];
 
   obligatorios.forEach((campo) => {
     campo.addEventListener("input", () => {
@@ -138,35 +174,31 @@ if (formulario) {
     });
 
     if (faltantes.length) {
-      error.textContent = "Completa tu nombre y cuéntanos qué necesitas.";
+      error.textContent = config.error;
       faltantes[0].focus();
       return;
     }
     error.textContent = "";
 
-    const nombre = formulario.nombre.value.trim();
-    const telefono = formulario.telefono.value.trim();
-    const comuna = formulario.comuna.value.trim();
-    const servicio = formulario.servicio.value;
-    const mensaje = formulario.mensaje.value.trim();
+    const datos = {};
+    const lineas = [config.saludo];
+    config.campos.forEach(([name, etiqueta]) => {
+      datos[name] = valorCampo(formulario.elements[name]);
+      if (datos[name]) lineas.push(`${etiqueta}: ${datos[name]}`);
+    });
 
-    const lineas = [
-      "Hola, quiero cotizar un trabajo con DF Construcciones SPA.",
-      `Nombre: ${nombre}`,
-      telefono ? `Teléfono: ${telefono}` : null,
-      comuna ? `Comuna: ${comuna}` : null,
-      `Servicio: ${servicio}`,
-      `Detalle: ${mensaje}`,
-    ].filter(Boolean);
-
+    const texto = encodeURIComponent(lineas.join("\n"));
     const canal = e.submitter?.value || "whatsapp";
 
     if (canal === "correo") {
-      const asunto = `Cotización: ${servicio} — ${nombre}`;
-      window.location.href =
-        `mailto:${CORREO}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(lineas.join("\n"))}`;
+      window.location.href = `mailto:${CORREO}?subject=${encodeURIComponent(config.asunto(datos))}&body=${texto}`;
     } else {
-      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(lineas.join("\n"))}`, "_blank", "noopener");
+      window.open(`https://wa.me/${WHATSAPP}?text=${texto}`, "_blank", "noopener");
     }
   });
-}
+};
+
+Object.entries(FORMULARIOS).forEach(([id, config]) => {
+  const formulario = document.getElementById(id);
+  if (formulario) activarFormulario(formulario, config);
+});
