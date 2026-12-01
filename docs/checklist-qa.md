@@ -33,8 +33,8 @@ Usar antes de cada entrega o cambio importante. Marcar cada punto como ✅ (cump
 
 - [ ] "Llamar" y "Llámanos" abren el marcador del teléfono en el celular.
 - [ ] El botón flotante (escritorio) y "WhatsApp" abren un chat con el número correcto.
-- [ ] En celular, la barra inferior (Llamar · WhatsApp · Cotizar) está siempre visible, no tapa el final de la página y reemplaza al botón flotante.
-- [ ] En celular, "WhatsApp" de la barra abre el chat con el mensaje escrito y "Cotizar" abre en el formulario.
+- [ ] En celular se ven tres botones flotantes (Llamar, Cotizar o Postular, y WhatsApp); se ocultan con el visor abierto y sobre los formularios, y no tapan el texto del pie.
+- [ ] En celular, el botón flotante de WhatsApp abre el chat con el mensaje escrito y Cotizar abre en el formulario.
 - [ ] Formulario vacío → muestra el mensaje de error y marca los campos obligatorios.
 - [ ] "Enviar por WhatsApp" abre WhatsApp con nombre, teléfono, comuna, servicio y detalle.
 - [ ] "Enviar por correo" abre la app de correo con el asunto y el cuerpo completos.

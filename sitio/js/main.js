@@ -141,6 +141,17 @@ document.querySelectorAll("[data-carrusel]").forEach((carrusel) => {
   new ResizeObserver(actualizar).observe(carrusel);
 });
 
+/* ---------- Botones flotantes (solo celular): se ocultan cuando un formulario pasa por debajo ---------- */
+const flotantes = document.querySelector(".flotantes");
+const formularioPagina = document.querySelector(".formulario");
+
+if (flotantes && formularioPagina) {
+  new IntersectionObserver(
+    ([entrada]) => flotantes.classList.toggle("flotantes--ocultos", entrada.isIntersecting),
+    { rootMargin: "-65% 0px 0px 0px" }, // solo cuenta el tercio inferior de la pantalla
+  ).observe(formularioPagina);
+}
+
 /* ---------- Formularios de cotización y postulación: WhatsApp o correo ---------- */
 // Cada formulario define sus textos; "campos" es [name, etiqueta] en el orden del mensaje.
 // Los obligatorios son los que llevan "required" en el HTML y los vacíos no se envían.

@@ -31,9 +31,9 @@ El sitio ofrece tres caminos según la urgencia del cliente:
 
 | Camino | Pasos desde cualquier página | Cuándo lo usa el cliente |
 |---|---|---|
-| Llamar | 1 (barra inferior en celular; botón "Llámanos" o el número) | Quiere hablar ahora |
-| WhatsApp directo | 1 (barra inferior en celular; botón flotante en escritorio) | Prefiere escribir y enviar fotos de su espacio |
-| Formulario de cotización | 3 (Pedir cotización, o Cotizar en la barra del celular → completar → enviar) | Quiere dejar los detalles ordenados. Elige recibir la respuesta por WhatsApp o por correo |
+| Llamar | 1 (botón flotante en celular; botón "Llámanos" o el número) | Quiere hablar ahora |
+| WhatsApp directo | 1 (botón flotante) | Prefiere escribir y enviar fotos de su espacio |
+| Formulario de cotización | 3 (Pedir cotización, o el botón flotante Cotizar en celular → completar → enviar) | Quiere dejar los detalles ordenados. Elige recibir la respuesta por WhatsApp o por correo |
 
 Además, cada público nuevo tiene su propio flujo:
 
@@ -48,25 +48,25 @@ Los formularios no guardan datos en ningún servidor: arman el mensaje y lo abre
 
 Al revisar el sitio en su celular, el supervisor comentó: "está bonito, pero en el celular aburre scrollear tanto, y un cliente no querría tocar tantos botones". Los cambios se aplican solo hasta 600 px de ancho; a 1366 px las 8 páginas quedaron idénticas, comparadas píxel a píxel.
 
-**Altura de página en celular** (390 × 844, `document.body.scrollHeight`, en px; incluye los 60 px reservados para la barra):
+**Altura de página en celular** (390 × 844, `document.body.scrollHeight`, en px):
 
 | Página | Antes | Después | Reducción |
 |---|---|---|---|
-| Inicio | 5.361 | 2.980 | −44 % |
-| Sobre nosotros | 3.778 | 2.808 | −26 % |
-| Servicios | 5.003 | 3.092 | −38 % |
-| Proyectos | 5.340 | 1.948 | −64 % |
-| Constructoras | 5.158 | 3.667 | −29 % |
-| Contacto | 2.875 | 2.193 | −24 % |
-| Trabaja con nosotros | 3.956 | 3.186 | −19 % |
+| Inicio | 5.361 | 2.920 | −46 % |
+| Sobre nosotros | 3.778 | 2.748 | −27 % |
+| Servicios | 5.003 | 3.032 | −39 % |
+| Proyectos | 5.340 | 1.888 | −65 % |
+| Constructoras | 5.158 | 3.607 | −30 % |
+| Contacto | 2.875 | 2.133 | −26 % |
+| Trabaja con nosotros | 3.956 | 3.126 | −21 % |
 | Página 404 | 844 | 844 | 0 % |
-| **Total** | **32.315** | **20.718** | **−36 %** |
+| **Total** | **32.315** | **20.298** | **−37 %** |
 
 **Desde Inicio hasta WhatsApp con una cotización** (no cuenta las teclas al escribir):
 
 | Camino | Antes | Después | Diferencia |
 |---|---|---|---|
-| WhatsApp con el mensaje de cotización ya escrito | 4 toques (solo por el formulario; el botón flotante abría un chat vacío) | 1 toque (WhatsApp en la barra) | −75 % |
+| WhatsApp con el mensaje de cotización ya escrito | 4 toques (solo por el formulario; el botón flotante abría un chat vacío) | 1 toque (botón flotante de WhatsApp) | −75 % |
 | Formulario completo (abrir, nombre, mensaje, enviar) | 4 toques | 4 toques | 0 % |
 | Desplazamiento hasta el formulario, al abrir Contacto | 1.014 px | 0 px (Cotizar abre en el formulario) | −100 % |
 
@@ -74,8 +74,8 @@ El formulario conserva sus 4 toques porque se mantienen los dos datos obligatori
 
 | Cambio | Por qué |
 |---|---|
-| Barra fija: Llamar · WhatsApp · Cotizar, en vez del botón flotante | Las tres acciones quedan a un toque desde cualquier punto. En Constructoras, Cotizar baja a su propio formulario; en Trabaja con nosotros, el botón es Postular |
-| Se quita la banda "Cuéntanos tu proyecto" | Su único botón repetía Cotizar, que ahora está siempre a la vista |
+| Tres botones flotantes redondos, abajo a la derecha: Llamar, Cotizar y WhatsApp (reemplazan a una primera versión con barra fija) | Las acciones quedan a un toque sin reservar una franja de la pantalla. En Constructoras, Cotizar baja a su propio formulario; en Trabaja con nosotros, el botón es Postular. Se ocultan con el visor abierto y cuando un formulario pasa por debajo, para no tapar sus campos ni botones |
+| Se quita la banda "Cuéntanos tu proyecto" | Su único botón repetía Cotizar, que ahora es un botón flotante |
 | Inicio: portada compacta, servicios en 2 columnas, razones compactas y trabajos en carrusel | Conserva todos los textos y fotos |
 | Proyectos: 2 columnas y filtros en una fila deslizable | El detalle de cada foto se lee en el visor |
 | Servicios: foto más baja y lista compacta, sin `<details>` | Plegar el contenido agregaría toques |
